@@ -1,0 +1,11 @@
+
+requests>=2.32
+tenacity>=8.2
+pandas>=2.2
+python-dateutil>=2.9
+tqdm>=4.66
+pydantic>=2.8
+rapidfuzz>=3.9
+pytest>=8.2
+responses>=0.25
+python-dotenv>=1.0
